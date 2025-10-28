@@ -54,8 +54,7 @@ dist-ssr/
 backend/uploads/*
 !backend/uploads/.gitkeep
 
-# Models (large files)
-models/*.pth
+# Models (large files) - PlantVillage dataset excluded, .pth handled by Git LFS
 models/PlantVillage/
 models/kaggle.json
 
